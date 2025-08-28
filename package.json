@@ -14,7 +14,7 @@
   "dependencies": {
     "@expo/metro-runtime": "~3.2.1",
     "@expo/webpack-config": "~19.0.1",
-    "expo": "^52.0.18",
+    "expo": "^52.0.47",
     "expo-status-bar": "~1.12.1",
     "react": "18.2.0",
     "react-dom": "^18.2.0",
@@ -26,5 +26,17 @@
     "@pmmmwh/react-refresh-webpack-plugin": "^0.5.13",
     "react-refresh": "^0.14.2"
   },
-  "private": true
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EversonBacelli/pam1_react_native.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EversonBacelli/pam1_react_native/issues"
+  },
+  "homepage": "https://github.com/EversonBacelli/pam1_react_native#readme",
+  "description": ""
 }
